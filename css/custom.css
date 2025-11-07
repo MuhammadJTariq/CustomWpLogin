@@ -1,0 +1,35 @@
+/* === Custom WordPress Login Styling === */
+
+/* Responsive tweak */
+
+
+/* === Login form wrapper === */
+
+body.login{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#login{
+  width: max-content;
+  height: min-content;
+  padding:0;
+}
+
+
+
+
+
+#login p#nav, #login p#backtoblog{
+  margin-top:0;
+}
+
+body.login h1 a {
+
+}
+
+#login form p{
+  width:100%;
+}
+
